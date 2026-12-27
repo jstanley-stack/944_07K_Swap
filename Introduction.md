@@ -16,9 +16,9 @@ Hey, my name is James. I have owned my 1988 924S, Cat, for 6 years. I am a syste
 
 I've included a few pictures below of Cat before the swap. 
 
-![Cat_the_porsche](/images/cat_1.jpeg)
+![Cat_the_porsche](images/cat_1.jpeg)
 
-![Cat_the_porsche_in_snow](/images/cat_2.jpeg)
+![Cat_the_porsche_in_snow](images/cat_2.jpeg)
 
 ## Navigation
 I have set up this repo in sections. Some of those sections you can skip, depending on a few choices. I recommend thinking about these choices before you start the project to determine what makes the most sense for you.
