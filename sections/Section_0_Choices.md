@@ -81,7 +81,88 @@ As mentioned in the introduction, I kept this build for now Naturally Aspirated,
 
 For now, expect turbocharging to add an additional 2500 to the build, plus some potential fab work that I don't discuss here. 
 
+## Bottom Line
+
+Ultimately, I tore down my engine to the bare block, sent it off to a machine shop, and then painted it and rebuilt it myself. When I saw how good the rotating assembly looked, I almost wished I hadn't. However, I learned a lot putting it back together and I added a lot of peace of mind to the job knowing that I had laid eyes on everything. 
+
+It added about 30-45 days to the job, more if you count time waiting for the machine shop to finishe their work, but I don't regret doing it. You need to decide if the peace of mind is worth the monetary cost and time spent. If you decide that it is worth it, check out Section 2 in its entirety. If you decide no need, you'll take your chance, Section 2.5 is the only one that will be of interest. There I talk about timing the engine with the new timing kit. 
 
 # Decision 2: To Wire or Not to Wire
 
-### Decision 2.1: To Really DIY or Not...
+I will be the first to admit, when I started this project, the most daunting aspect was wiring. I had done the rod bearings on the original 944/924S engine before, I had done a head gasket, I was feeling confident in my ability to do the mechanical work. But the electrical work was a bit scary. 
+
+I decided to wire everything from scratch for a few reasons. Primarily, I undertook this project to learn as much as I could, and I knew wiring was a weak aspect of my automotive knowledge. So by forcing myself to learn, I would benefit myself in the long run. 
+
+When it comes to wiring, you have really 3 options. 
+
+  - Option 1: Buy the Boost Brothers Garage wiring harness and ECU and have everything done for you, at a professional level, with very little time or energy required. Cost: $$$$
+  - Option 2: Buy the pre-terminated harness from your ECU supplier of choice when you buy the ECU. Cost: $$$
+  - Option 3: Buy your ECU and wiring separately, sourcing TXL wire from suppliers such as Wire Barn or ProWire USA. Cost: $$$
+
+If you go with Option 1, feel free to stop reading after this paragraph. My 1 word of warning with Option 1 is this: If you plug everything in, go to start the engine, and nothing happens, or something isn't running right, you are going to have no idea where to start. You won't know if this is an electrical problem, an engine problem, nothing, because you have 1 big variable that you yourself have no way of ruling out. I don't recommend it, but if you are already a wiring wiz and just want a finished product, BBG makes a fantastic harness. 
+
+I went with Option 3. I wish I had gone with Option 2. If you have any interest in wiring at all, go with Option 2. 
+
+Option 2 gets you a preterminated harness that already has all the leads connected like they should be to the ECU side. You still have to figure out how to terminate the leads on the sensor/actuator/consumer side, but you don't have to worry if you pushed that pin in to the 34 pin harness far enough.
+
+Furthermore, if you spring for a "Premium" harness from Haltech, you already get a wired fuse and relay box. I highly recommend going this route. Its not that expensive, and it gives you everything you need. If you are worried about running out of wire, buy a 10 pack of 25 ft TXL from Wirebarn for $50 and you'll be golden. 
+
+## Option 3
+
+So you are feeling a little crazy and want to try wiring the whole thing, yourself, from scratch. Good on you. It's going to start off really confusing but Section 8 should have all the details you need to go from a mess to a masterpiece (or at least, good enough for your first time).
+
+Here are a few things that you are going to want to consider with Option 3. You are probably not going to be saving *that much* money over Option 2. In all reality, you are probably going to spend a bit more. There are certain types of wiring crimpers that you will need to crimp the ECU pins, and those crimpers are a little pricy. I will talk more about what type of crimpers I recommend in Section 8, but just plan on ordering about $100 in tools and equipment. 
+
+### Ordering Wire
+
+If you go with option 3, you will need to order wire. I ordered it from WireBarn which is a US based supplier who has TXL by the boatload. I found their prices to be reasonable and their shipping was quick. I ordered primarily 20 Gauge, 18 Gauge, and 14 gauge, along with some 10 gauge and 2 gauge wire because my battery cables were shot. I have put some lengths below.
+
+  - 20 Gauge - 800 ft (various colors)
+  - 18 Gauge - 200 ft (just red and black)
+  - 14 Gauge - 150 ft (various colors)
+  - 10 Gauge - 20 ft (10 red, 10 black)
+  - 2 Gauge - 30 ft (15 red, 15 black)
+
+This seemed like more than enough wire. I have probably 200 ft of 20 gauge left over, and maybe 20 ft of 18 gauge. I used all my 2, 10, and 14 gauge although I did make some mistakes and end up scrapping a decent amount of wire. If I were to order it all again, I would probably order some additional 18 gauge, in a different color, and a bit less 20 gauge. Either way, it'll get used eventually by other projects so I wasn't too worried about it. 
+
+## Options 2 and 3 Additional Costs
+
+Whether you choose Option 2 or Option 3, you are going to have some additional costs beyond wires. 
+
+
+### Crimp Terminals
+
+You are going to need to buy Crimp Terminals. VW Audi has their own special kind. There is so much information about this online and none of it seemed to actually name where to buy the crimp terminals or what they are called. Do yourself a favor, go to Ballenger Motorsports and order 100 of each of these two types. 
+
+[Crimp Terminals](images\section_0_wires.png)
+
+[JPT Big](https://www.bmotorsports.com/shop/product_info.php/products_id/606)
+
+[JPT Small](https://www.bmotorsports.com/shop/product_info.php/products_id/4038)
+
+You won't need all 100, but you will ruin about 10-20% when you are first learning how they work, and another 15% will fall on your floor, lost forever. Just order a bunch.
+
+Other non-VW terminals like ring terminals and spade terminals are helpful for grounding & similar activities. I recommend buying a set from Amazon that have adhesive heat shrink. I have had good luck with those. 
+
+Finally, some butt connectors with adhesive heat shrink can go a long way when splicing in to the existing Porsche 'body' harness. 
+
+### VW Connectors
+
+If you bought a donor engine with a harness, you may be able to salvage a few of the connectors. However, most of mine broke in the process, so I would be prepared to buy new ones. 
+
+See Section 1.8 for more specific links on different types of connectors. 
+
+### Sheathing and Heat Shrink
+
+I used the split loom braided sheathing. I would not recommend it. Get expandable braided sheathing and it will look a lot nicer. 
+
+For heat shrink, get a variety pack of spools with adhesive inside with a 3-1 shrink ratio and you'll be golden. Pre-cut sections are kind of annoying, so I recommend uncut lengths. 
+
+### Fuses & Relays
+
+You don't need to go crazy with a fuse box. You could probably get away with 3 relays and some fuses. I got my fuse box from Amazon and it seems like its holding up fine. Don't buy the prewired ones, do the wiring yourself and it'll look better and make more sense. 
+
+### Optional: PDMs
+
+If you are really fancy, you could buy a Power Distribution Module, which is basically a programmable Relay and Fuse block. I am not that fancy, but it probably would have saved some wiring mess. If you don't know how fuses and relays work, this probably isn't for you. 
+
