@@ -166,3 +166,9 @@ You don't need to go crazy with a fuse box. You could probably get away with 3 r
 
 If you are really fancy, you could buy a Power Distribution Module, which is basically a programmable Relay and Fuse block. I am not that fancy, but it probably would have saved some wiring mess. If you don't know how fuses and relays work, this probably isn't for you. 
 
+
+# Final Thoughts
+
+So its that easy, just make a few choices and away you go! Not really, but having a plan is important. 
+
+Whether you decide to do a full tear down and wiring harness like I did, or you let the professionals handle that, there is still a lot to talk about. Hopefully this section gave you a good understanding of some of the bigger decisions that happen before the Boost Brothers Kit is even dropped off at your door. There is still a lot to do, see you in Section 1. 
