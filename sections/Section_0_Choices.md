@@ -15,9 +15,9 @@ This decision is roughly a $800 - $1500 decision, based on the condition of your
 
 When I bought my 07K, I picked it up from a local junkyard with a description of "130K MILES 160 PSI HOT ALL 5" and a price tag of $400 plus the truck rental to get it to my garage. That was it. I bought the engine shortly after I ordered the swap kit and my kit was still in development when the engine made it back to my doorstep. 
 
-[Engine_1](../images/section_0_engine_2.jpeg)
+[Engine_1](/images/section_0_engine_2.jpeg)
 
-[Engine_2](../images/section_0_engine_1.jpeg)
+[Engine_2](/images/section_0_engine_1.jpeg)
 
 It may be obvious but still worth stating: you will need an engine hoist and an engine stand no matter which decision you make. I will address these more in Section 1 as to which options I think you should buy. 
 
@@ -134,7 +134,7 @@ Whether you choose Option 2 or Option 3, you are going to have some additional c
 
 You are going to need to buy Crimp Terminals. VW Audi has their own special kind. There is so much information about this online and none of it seemed to actually name where to buy the crimp terminals or what they are called. Do yourself a favor, go to Ballenger Motorsports and order 100 of each of these two types. 
 
-[Crimp Terminals](images\section_0_wires.png)
+[Crimp Terminals](/images/section_0_wires.png)
 
 [JPT Big](https://www.bmotorsports.com/shop/product_info.php/products_id/606)
 
