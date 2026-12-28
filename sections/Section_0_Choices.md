@@ -43,7 +43,7 @@ A [set of Head Bolts](https://www.fcpeuro.com/products/vw-engine-cylinder-head-b
 
 [Main Cap Bolts](https://www.fcpeuro.com/products/vw-engine-crankshaft-main-bearing-cap-bolt-vag-wht000007) [PN WHT000007] can be purchased for around $8.50 if you can find them. I had ordered them originally from FCP euro but was informed that they were actually out of stock with no expected return date. I ended up buying them directly from VW for about $10. You will need 12 for a total of around $100
 
-A set of [Main Cap Bearings](https://kingenginebuilders.com/mb-639sm?srsltid=AY6E963mK93gIJ5yAZc7SQk0hIoi0qDRR-Dx7gIDXAG2VKC3naSgfuzk) can be purchased from King Bearings for around $65 
+A set of [Main Cap Bearings](https://kingenginebuilders.com/mb-639sm?srsltid=AY6E963mK93gIJ5yAZc7SQk0hIoi0qDRR-Dx7gIDXAG2VKC3naSgfuzk) can be purchased from King Bearings for around $65. King lists these as correct for the CEPA and CEPB engines from the Audi TTRS, but they work fine for the 07K as well. No oiling issues or oil pressure concerns.  
 
 A set of Rod Bearings can be purchased, with a [lower bearing](https://www.fcpeuro.com/products/vw-engine-connecting-rod-bearing-lower-vag-07k105701fglb) and an [upper bearing](https://www.fcpeuro.com/products/vw-engine-connecting-rod-bearing-upper-vag-07k105701eglb) needing to be purchased separately. These run about $12-$13 a side, for a total of $130 for the set of 5 uppers and 5 lowers 
 
@@ -56,11 +56,11 @@ Piston Rings were a bit hard to find for some reason, but I was able to make do 
 
 ## Machine Shop Costs 
 
-You can decide if you want to buy a set of micrometers to measure bearing clearances, borrow them from a friend, or have a machine shop do all that for you. At the very minimum, I recommend sending the cylinder head and block to a machine shop to be skimmed and cleaned. This was my path and it cost me about $350 delivering them everything torn down. I did not need to have them hone the cylinders, but you may, so be aware of that additional cost. Being in a High Cost of Living area, your costs may be slightly different. 
+You can decide if you want to buy a set of micrometers to measure bearing clearances, borrow them from a friend, or have a machine shop do all that for you. At the very minimum, I recommend sending the cylinder head and block to a machine shop to be skimmed and cleaned. This was my path and it cost me about $350 delivering them everything torn down. I did not need to have them hone the cylinders, but you may, so be aware of that additional cost. I am in a High Cost of Living area, so your costs may be slightly different. People online claim to be able to find a machine shop to clean and deck an entire engine for twelve bucks and a cigarette, but I haven't yet.
 
-However, if you have the shop start mic'ing your crankshaft, and reassembling things for you, expect that number to end up somewhere in the $600+ range. One of the issues with these engines is they are not super well known, so your shop may not realize what all is required. 
+If you have the shop start mic'ing your crankshaft, and reassembling things for you, expect that number to end up somewhere in the $600+ range. One of the issues with these engines is they are not super well known, so your shop may not realize what all is required. 
 
-**WARNING**: Be advised, the Engine Block and Rear Timing Cover MUST be machined together, otherwise a head gasket will never seal due to a step discontinuity between the two. More on this in Section 2. 
+❗**WARNING**: Be advised, the Engine Block and Rear Timing Cover MUST be machined together, otherwise a head gasket will never seal due to a step discontinuity between the two. More on this in Section 2. 
 
 If you decide to buy the measuring equipment yourself, a set of digital or analog mics will cost a few hundred bucks from a reputable company like HAAS. I recommend getting a 1-2" and a 3-4" micrometer, the former for the connecting rod journals and the latter for the pistons & cylinder measuring. A bore micrometer will also be required and cost around $150 for a 1.5-6" unit. 
 
