@@ -1,0 +1,112 @@
+# Section 1 - Parts And Equipment
+
+This section is going to have a lot of links and a lot of sub-sections. I am going to keep things organized by theme. I will also try to highlight optional purchases or splurges that I have found helpful. Not selecting those options won't halt your progress, but I found them to be worth the money. 
+
+The sections are as follows
+
+ * Section 1.1 - Large Equipment 
+ * Section 1.2 - Tools 
+ * Section 1.3 - Engine Parts (Beyond the Swap Kit)
+ * Section 1.4 - 
+ * Section 1.5 - 
+ * Section 1.6 - 
+ * Section 1.7 -
+ * Section 1.8 - 
+
+
+## Section 1.1 - Large Equipment 
+
+### Engine Hoist
+
+Alright, I lied, there is actually 1 other choice you should consider if you don't already have an engine hoist. 
+
+I purchased the [1 Ton Harbor Freight](https://www.harborfreight.com/1-ton-capacity-asme-pase-certified-foldable-shop-crane-58794.html) engine hoist in preparation for pulling the Porsche engine and reinstalling the 07K engine. However, if I had it to do over again, I would strongly consider the [2 Ton Harbor Freight](https://www.harborfreight.com/2-ton-capacity-asme-pase-certified-foldable-shop-crane-58755.html) engine hoist for the extra length alone. Let me explain.
+
+In order to install the 07K engine with the 1 Ton Hoist, I had to remove the front bumper (2, 19mm bolts) and even then, the boom length was not long enough to guide the engine on to the mounts with the torque tube installed. I was basically having to swing the engine to get it close to the engine mount holes. 
+
+I ended up having to remove the transmission and sliding the torque back to get enough space to swing the 07K engine in to its mounts. It was absolutely a 2 person job and even then, it sucked. So do yourself a favor and buy the 2 ton hoist. 
+
+### Engine Stand - 3 Options
+
+If you don't already own an engine stand, you can get away with one of the following options pretty easily:
+
+ * Option 1 - 1/2 Ton Pittsburgh Stand and Modify the plate (more on this below)
+ * Option 2 - 1/2 Ton Pittsburgh Stand with [S&P Automotive Adapter mount ](https://s-pautomotive.com/product/07k-engine-stand-mount/)
+ * Option 3 - 1 Ton Pittsburgh Stand with [Eurowise Adapter Mount](https://shop.eurowise.com/products/ew07kesa?srsltid=AY6E962TTOUcYWJtFZG7o_8U74CiJmcp0xf9X4unfB78FH1Z6liTJObp) 
+
+It is my understanding that the Eurowise adapter will not fit on the new 1/2 ton Pittsburgh stands due to the eurowise adapter having a larger diameter. They may work on older versions of the Pittsburgh stand, just check if your plate carrier diameter is 2.375" or 2". 
+
+If you chose to modify the plate, you'll need a 1/2 Cobalt Drill Bit. You can use 3 of the 4 existing arms on the stand to get two M6 bolts and 1 M8 bolt in the red circles below, and then use your cobalt drill to put a bolt hole in the center blue circle. 
+
+![Bolt Holes for Adapter](/images/section_1_engine_1.jpeg)
+
+The end result looks a little like this:
+
+![With Carrier Attached](/images/section_1_engine_2.jpeg)
+
+You'll find you have a lot of options with how to arrange the arms, assuming you drill that center hole. This worked very well for me. Because I was on a time crunch to get the lower oil pan mailed off the BBG, I didn't want to wait for a stand to come in. The result was a $30 drill bit and some cutting fluid. 2 M6 and 2 M8 bolts would be enough to hold up the whole car, so just get some Grade 10.8 or 12.9 and you'll be fine. 
+
+## Section 1.2 - Tools
+
+I am going to assume you have a standard set of metric wrenches, ratchets, and sockets in 1/4, 3/8, and 1/2 drive. Also I assume you already own a jack and 4 jack stands. I've added some 'standard' tools that you'll also want / need.
+
+### Standard-ish Tools
+
+The following are required
+
+ * A full set of long and short Torx Bits. Sockets or Keys should be fine, pass on the T handles 
+ * A full set of triple-square bits, short or stubby should be sufficient 
+ * 3/8 and 1/2 Torque Wrench. It is optional (but highly recommended) to buy units that can do torque angle
+ * Depending on what Exhaust Manifold you buy (Section 1.3), a 12 and 13 mm Offset Wrench were very helpful
+ * An [AN Adjustable Wrench](https://www.improvedracing.com/plumbing/anodized-aluminum-adjustable-an-wrench-16.html?gad_source=1&gad_campaignid=6457338395&gclid=Cj0KCQiArsjZBhCbARIsAIeuNolDrchSfaK3mA5LWL1vZtl3GDN_DlKii9Ic7PpnE-xDcbqRZysZcg4aAi0aEALw_wcB) or set of [AN wrenches](https://www.racetronix.biz/p/an-wrench-set-3-to-20-an-double-ended-7-pieces-aluminum/wrn-anset316dh)
+ * A set of [AN Vice Jaws ](https://www.summitracing.com/part/earls-performance/1044erl/2191468) (technically optional but you will hate not having them)
+ * A decent multimeter with a long set of probes. Bonus points if your probes have the ability to hook on to pins. 
+ * A sawzall or similar to cut the accessory bracket. A plug in one is just fine, and a Diablo Blade will make short work of it
+ * A [Load Leveler](https://www.harborfreight.com/3-4-quarter-ton-capacity-heavy-duty-load-leveler-67441.html)
+ *  
+  
+The following are optional / only required if you are tearing down the engine 
+
+ * An E10 Torx Socket for removing / installing the Connecting Rod Bolts
+ * A [1-2" Micrometer](https://www.haastooling.com/p/09-0219)
+    * Note, I like HAAS. They are good quality for not crazy money
+ * A [3-4" Micrometer](https://www.haastooling.com/p/09-0221)
+ * A [1-6" Bore Micrometer](https://www.haastooling.com/p/09-0393)
+
+### VW Audi Specific Tools
+
+There are two VW Audi Tools that you should definitely have, and 1 additional if you are planning on taking off the cylinder head. 
+
+ - Timing Chain Locking Kit, either version should be fine
+   - [Schwaben Version - ES#4491730 - $160](https://www.ecstuning.com/b-schwaben-parts/audi-timing-tool-kit/lcb454sch/?gad_source=1&gad_campaignid=19434531800&gclid=Cj0KCQiArsjZBhCbARIsAIeuNokJhfhaN9vctygIoGdKa2fmd9gTMr6GTQ3p12k-GaIbQ9QTo59Qr3gaAkbjEALw_wcB)
+   - [Amazon Version - $75](https://www.amazon.com/Yuesstloo-Camshaft-Locking-Compatible-Touareg/dp/B0CSFL7FHZ/ref=sr_1_2_sspa?crid=MOGG6GGCIZ0U&dib=eyJ2IjoiMSJ9.tx9YF50f769pSBlY6u37RxmvZTGrHN3abnBLhUzX8ER19GmSt0YUnXYxNV0V1FjiVdX9GbmaaA0k-ctYeJeUe_W8Au6o3NPdKZzB72apW4XHntw1HACQ9gY5fsidYzFwy172447orN3I0z4On7xGY_vvEn6U2TedquMlEfGryFaw8Yk3NieBAtsxrC7uPwH6Rf6UET3m3fHLhhIy5QfuMh1JhCXGqP9Gjn2j1u3AwEXWIta-mBXMWxS2XgTcn3RFivt7GRlQuQvDTPKYfUnb85rJ6vY6L4s3obCslt9NZQA._e9hzERJ1wR_NwemzQfANXeNvw7HzxpksWQBZAzIPAs&dib_tag=se&keywords=VW%2B2.5L%2BTiming%2BChain%2BTools&qid=1798476795&s=automotive&sprefix=vw%2B2.5l%2Btiming%2Bchain%2Btools%2Cautomotive%2C151&sr=1-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)
+- Crankshaft Holding / Rotating Tool - T03003A
+    - [Freedom Racing - $60](https://www.freedomracing.com/t03003a-2-5l-crankshaft-turning-rotating-socket-tool-alt.html?___store=default&gad_source=1&gad_campaignid=21449300282&gclid=Cj0KCQiArsjZBhCbARIsAIeuNokuhl2PFMwloEJb8aCilZqLJPuvtjJo0x1lZH8lA9lTHKm5bSzTEJQaAt8xEALw_wcB)
+    - [Snap On VW Version - $120 ](https://vw.snapon.com/SpecialToolsDetail.aspx?itemId=5208)
+- Optional - Polydrive Tool for removing Head Bolts - T10070
+    - [FCP Euro - $35](https://www.fcpeuro.com/products/vw-audi-head-bolt-socket-assenmacher-3462)
+
+### Super Speciality Tools
+
+You don't *need* a 3D Printer for this job to go well. However, I will say, I printed my Intake Tube with ICV Port and my Fuel Pressure Regulator bracket, as well as a few other bits along the way. If you weren't planning on buying one, don't bother, but if you were considering it, this might be your sign. 
+
+I got by with a cheap AnyCubic unit. 
+
+## Section 1.3 - Engine Parts 
+
+[Boost Brothers Garage provides a good list of some of the necessary parts ](https://docs.google.com/spreadsheets/d/1nZRGwwyq1NXvGXaI34c_1GyooNJDtmBfquZeqxD_5L8/edit?usp=sharing) on their website. I've tried to detail some additional parts that you need and some choices I made that I think have been good. Its at this point, I think it make sense to show a few pictures of my engine bay during the progress
+
+### Quick aside, Engine Bay
+
+The green Radium Fuel Pressure Regulator/Damper can be seen on mounted to the Power Steering Resevoir bracket, and the oil cooler routing can be seen using the old Air Filter Bracket as a mounting point. 
+
+![Engine Stuff](/images/section_1_engine_3.jpeg)
+
+### Back to Engine Parts
+
+ * [SPA Cast Turbo Exhaust Manifold](https://spaturbousa.com/products/spa-turbo-t3-manifold-for-vw-5-cyl-2-5l-20v-fsi-engines-tmw17) was my choice for manifold, with a wastegate block off. 
+    * [38 MM Ebay Special Wastegate Blockoff Plate](https://www.ebay.com/itm/387171770019)
+ * 
+
+
+

@@ -26,13 +26,13 @@ I've included a few pictures below of Cat before the swap.
 
 No good Technical Document is complete without a few documented assumptions, so here they are. 
 
-I am assuming you are purchasing (or have purchased) the [Boost Brothers Garage 07K Swap](https://www.boostbrothersgarage.com/collections/944-07k-swap/products/944-07k-swap-full-kit) kit. They are the only ones on the market who make a kit, at the time of writing this document, and the entire kit is top notch. 
+ * I am assuming you are purchasing (or have purchased) the [Boost Brothers Garage 07K Swap](https://www.boostbrothersgarage.com/collections/944-07k-swap/products/944-07k-swap-full-kit) kit. They are the only ones on the market who make a kit, at the time of writing this document, and the entire kit is top notch. 
 
-I am assuming you are purchasing an aftermarket ECU, and lightly assuming you are purchasing a Haltech Elite 750 (Discontinued Mid - 2026) or Haltech Nexus T2 (Elite 750 Successor). Any aftermarket ECU will do, but it needs to be able to handle a 5 cylinder engine which some cheaper ones like Megasquirt don't tend to do, at least not elegantly. 
+ * I am assuming you are purchasing an aftermarket ECU, and lightly assuming you are purchasing a Haltech Elite 750 (Discontinued Mid - 2026) or Haltech Nexus T2 (Elite 750 Successor). Any aftermarket ECU will do, but it needs to be able to handle a 5 cylinder engine which some cheaper ones like Megasquirt don't tend to do, at least not elegantly. 
 
-I am assuming you have at least turned a wrench a few times in your life. This swap is not particularly *hard*, but it takes time and some experience to not feel completely overwhelming. 
+ * I am assuming you have at least turned a wrench a few times in your life. This swap is not particularly *hard*, that is to say, it requires no deep technical expertise, but it takes time and some experience to not feel completely overwhelming. 
 
-I am assuming you want to learn. I will be going in to a lot of detail, as much as I can, in every section. I think its all worth reading, but I will try to emphasize the highlights. 
+ * I am assuming you want to learn. I will be going in to a lot of detail, as much as I can, in every section. I think its all worth reading, but I will try to emphasize the highlights. 
 
 ## Navigation
 I have set up this repo in sections. Some of those sections you can skip, depending on a few choices. I recommend thinking about these choices before you start the project to determine what makes the most sense for you.
