@@ -83,9 +83,11 @@ For now, expect turbocharging to add an additional 2500 to the build, plus some 
 
 ## Bottom Line
 
-Ultimately, I tore down my engine to the bare block, sent it off to a machine shop, and then painted it and rebuilt it myself. When I saw how good the rotating assembly looked, I almost wished I hadn't. However, I learned a lot putting it back together and I added a lot of peace of mind to the job knowing that I had laid eyes on everything. 
+Ultimately, I tore down my engine to the bare block, sent it off to a machine shop, and then painted it and rebuilt it myself. When I saw how good the rotating assembly looked, I almost wished I hadn't. However, I learned a lot putting it back together and I added a lot of peace of mind to the job knowing that I had laid eyes on everything. Also, look how clean that looks.
 
-It added about 30-45 days to the job, more if you count time waiting for the machine shop to finishe their work, but I don't regret doing it. You need to decide if the peace of mind is worth the monetary cost and time spent. If you decide that it is worth it, check out Section 2 in its entirety. If you decide no need, you'll take your chance, Section 2.5 is the only one that will be of interest. There I talk about timing the engine with the new timing kit. 
+![Shiny_Engine](/images/section_0_engine_4.jpeg)
+
+It added about 30-45 days to the job, more if you count time waiting for the machine shop to finish their work, but I don't regret doing it. You need to decide if the peace of mind is worth the monetary cost and time spent. If you decide that it is worth it, check out Section 2 in its entirety. If you decide no need, you'll take your chances, Section 2.5 is the only one that will be of interest. There I talk about timing the engine with the new timing kit. 
 
 # Decision 2: To Wire or Not to Wire
 
@@ -136,9 +138,9 @@ You are going to need to buy Crimp Terminals. VW Audi has their own special kind
 
 ![Crimp Terminals](/images/section_0_wires.png)
 
-[JPT Big](https://www.bmotorsports.com/shop/product_info.php/products_id/606)
+[JPT Big](https://www.bmotorsports.com/shop/product_info.php/products_id/606) - These are used for things like ignition coils.
 
-[JPT Small](https://www.bmotorsports.com/shop/product_info.php/products_id/4038)
+[JPT Small](https://www.bmotorsports.com/shop/product_info.php/products_id/4038) - These are used for things like Fuel Injectors and sensors like temperature and crankshaft position sensors. 
 
 You won't need all 100, but you will ruin about 10-20% when you are first learning how they work, and another 15% will fall on your floor, lost forever. Just order a bunch.
 
@@ -160,7 +162,7 @@ For heat shrink, get a variety pack of spools with adhesive inside with a 3-1 sh
 
 ### Fuses & Relays
 
-You don't need to go crazy with a fuse box. You could probably get away with 3 relays and some fuses. I got my fuse box from Amazon and it seems like its holding up fine. Don't buy the prewired ones, do the wiring yourself and it'll look better and make more sense. 
+You don't need to go crazy with a fuse box. You could probably get away with 3 relays and some fuses. A lot of the existing 944 relays will get used, but some I found it easier to just rewire. I got my fuse box from Amazon and it seems like its holding up fine. Don't buy the prewired ones, do the wiring yourself and it'll look better and make more sense. 
 
 ### Optional: PDMs
 
