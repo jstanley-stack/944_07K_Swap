@@ -115,7 +115,25 @@ I had previously removed Power Steering from the engine, so I needed an aftermar
 
 ![Pulley Cut Placement](/images/section_1_engine_4.png)
 
+## Cooling System Parts
 
+I am going to shout out Cam from [AlliedCam1 on Youtube](https://www.youtube.com/@alliedcam1) for this next image. It was the best diagram of the cooling system I could find.
+
+![Cooling Diagram](/images/section_1_cooling_1.png)
+
+
+I found all of these at either Amazon or the local Auto parts store. 
+
+ * [Dayco 72365](https://www.amazon.com/dp/B00J5YQG78?plpRedirect=mhFallback&ref=clp_hp_h_pc)
+ * [Dayco 72193](https://shop.advanceautoparts.com/p/dayco-curved-radiator-hoses-epdm-rubber-standard-duty-16-long-1.28-diameter-e72193/15590205-P)
+ * [Gates 22503](https://www.amazon.com/dp/B000C2UCTK?plpRedirect=mhFallback&ref=clp_hp_h_pc)
+ * [Gates 20416](https://www.oreillyauto.com/detail/c/gates/gates-coolant-hose/gat0/20416)
+ * For the 3/4s and 5/8s, I recommend getting about 10 feet of each because the angles get a little weird. Get a few right angle brass hose barbs as well 
+   * [3/4 Heater Hose](https://www.oreillyauto.com/detail/c/masterpro/masterpro-3-4-inch-x-6-foot-heater-hose/mhc1/hh0304)
+   * [5/8 Heater Hose](https://www.amazon.com/gp/aw/d/B0BRJFG4B8?pd_rd_plhdr=t&hsa_cr_id=0&qid=1798498512&sr=1-1-fec03104-6f11-4242-8f79-15fae2896f66&i=aps&aref=9nXcl6lOvN&_encoding=UTF8&ref_=sbx_s_sparkle_sbtcd_asin_0_title&pd_rd_w=Lz1f3&content-id=amzn1.sym.22e060df-ce87-467b-805a-61b8bd37fbe9%3Aamzn1.sym.22e060df-ce87-467b-805a-61b8bd37fbe9&pf_rd_p=22e060df-ce87-467b-805a-61b8bd37fbe9&pf_rd_r=3SN91QABABRTMJ30G6ZB&pd_rd_wg=Ap0Gl&pd_rd_r=aa4ded69-7e3f-4c7e-8aa1-59df1a720101&th=1)
+   * [90 Degree 3/4](https://www.amazon.com/90-Degree-Connector-Heavy-Duty-Joint-Automotive/dp/B0H5JLWV7B/ref=sr_1_7_sspa?crid=3DVZLO4JNTXU1&dib=eyJ2IjoiMSJ9.wB732R4KIe7wYeMBjgi7P5xp_np7FtgzJ_o4LsB7BSC_RIuohAHAbuV2JCUvwkYZJvcbZQ-3EewXVUD3ks6pTTyTuecOnst8eAAxrkCClx6BNjGsXBu1r_xhqV8EQK84uN3cL46vWn48_fhg8qZ9wFQRu0IPXEhVW8Kr1Mxz_G5DM087XHxPbSo_Vye7KoWkym5R2Mj-wv6CDaW_2ovDYrmrC0qAzCIjcx3BOf3o8WZZj8iEAABuiu6pwc4h4hkffJwn3oTHJerVq6QefyWudY2UXrqxM-rz5t4kqJnvnW8.PGHqsauu9gaTFXpGvj8CcOwApb377LwUw3UE_PcayZ4&dib_tag=se&keywords=90%2Bdegree%2B3%2F4s%2Belbow&qid=1798498573&s=hi&sprefix=90%2Bdegree%2B3%2F4s%2Belbow%2Ctools%2C141&sr=1-7-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1)
+   * [90 Degree 5/8](https://www.amazon.com/Coolant-Adapter-Connector-Cooling-Systems/dp/B0HK3B5SZQ/ref=sr_1_15?crid=MQBH9JHD4LDE&dib=eyJ2IjoiMSJ9.zqFNzrPQUSTB29TviLSPyfLcM33EfaIdTk7f95FDreZI0Ck9t82SrGzu448ag08PmgVP5akZvpo2WR6UxoFSzNTD_irw9__ab2T23W2QGTN9KbqDaVA8ocuA8nA81xCKAIg_eEJN_fqe0AaXTu6P3Mfc3V4jcET-4YJeoD5R7J44Ko1eqHNT9oCavBctVggI8980mzVlT4R0AtXFtMJDC_KvUgv4vcsyPHWwWAB3tAyTobxDdEY3z46XEgZJ48R6VcO-7Yb45g73NvJUk4axDyWPi_GwcxAToxG9Y0HCeV8.Ds2qy2YuSmNv4yQ79S8r5xlz5KIHMS1rxFIbBKNRlw8&dib_tag=se&keywords=90+degree+5%2F8+elbow&qid=1798498626&s=hi&sprefix=90+degree+5%2F8+elbow%2Ctools%2C245&sr=1-15)
+* [1999 Escalade Heater Control Valve](https://www.oreillyauto.com/detail/c/murray-climate-control/air-conditioning---heating/heater-control-valve/bec7acaa888e/murray-climate-control-heater-control-valve/mry0/74781/v/a/2851/automotive-suv-1999-cadillac-escalade)
 
 
 
