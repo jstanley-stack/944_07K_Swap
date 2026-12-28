@@ -7,9 +7,9 @@ The sections are as follows
  * Section 1.1 - Large Equipment 
  * Section 1.2 - Tools 
  * Section 1.3 - Engine Parts (Beyond the Swap Kit)
- * Section 1.4 - 
- * Section 1.5 - 
- * Section 1.6 - 
+ * Section 1.4 - Cooling System Parts
+ * Section 1.5 - Fuel System Parts
+ * Section 1.6 - Oil System Parts
  * Section 1.7 -
  * Section 1.8 - 
 
@@ -104,9 +104,20 @@ The green Radium Fuel Pressure Regulator/Damper can be seen on mounted to the Po
 
 ### Back to Engine Parts
 
- * [SPA Cast Turbo Exhaust Manifold](https://spaturbousa.com/products/spa-turbo-t3-manifold-for-vw-5-cyl-2-5l-20v-fsi-engines-tmw17) was my choice for manifold, with a wastegate block off. 
+ * [SPA Cast Turbo Exhaust Manifold](https://spaturbousa.com/products/spa-turbo-t3-manifold-for-vw-5-cyl-2-5l-20v-fsi-engines-tmw17) was my choice for manifold, with a wastegate block off since I am staying NA for the time being. 
     * [38 MM Ebay Special Wastegate Blockoff Plate](https://www.ebay.com/itm/387171770019)
- * 
+ * Because the 07K has an Secondary Air crossover tube, you'll need to block that off with something like [S&P SAI Plate](https://s-pautomotive.com/product/billet-parts-sai-plugs-mafmap-sensor-housings/) (Choose SAI Option). I like this product because of the O-Ring, but I'm sure a flat plate with some high temp RTV would work fine too.
+ * You'll need an Idle Air Control Valve, I like a Bosch Style two wire unit, something like this [Bosch PWM 2 Wire Haltech Unit](https://shopjimmyo.com/products/haltech-bosch-bac-pwm-2-port-2-pin-idle-air-control-valve) but you could go cheaper for sure. Haltech can handle it easily. If you check out Appendix A.4, my 3D Printed Intake Tube fits this style
+ 
+I had previously removed Power Steering from the engine, so I needed an aftermarket solution as opposed to the BBG power steering bracket. 
+
+ * I used the [iAbed AC Delete Pulley](https://byiabed.com/07K-25-Rabbit-TT-RS-AC-Delete-Pulley_p_94.html) along with a [06K145172 Idler Pulley Assembly](https://www.fcpeuro.com/products/vw-idler-pulley-febi-103897) with pulley removed and the red section cut off to clear the steering rack.  
+
+![Pulley Cut Placement](/images/section_1_engine_4.png)
+
+
+
+
 
 
 
