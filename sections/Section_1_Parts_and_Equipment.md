@@ -10,8 +10,8 @@ The sections are as follows
  * Section 1.4 - Cooling System Parts
  * Section 1.5 - Fuel System Parts
  * Section 1.6 - Oil System Parts
- * Section 1.7 -
- * Section 1.8 - 
+ * Section 1.7 - Other Hardware
+ * Section 1.8 - Wiring 
 
 
 ## Section 1.1 - Large Equipment 
@@ -65,7 +65,7 @@ The following are required
  * A decent multimeter with a long set of probes. Bonus points if your probes have the ability to hook on to pins. 
  * A sawzall or similar to cut the accessory bracket. A plug in one is just fine, and a Diablo Blade will make short work of it
  * A [Load Leveler](https://www.harborfreight.com/3-4-quarter-ton-capacity-heavy-duty-load-leveler-67441.html)
- *  
+ * A 27mm deep socket to tighten down the oil filter sandwich plate. 
   
 The following are optional / only required if you are tearing down the engine 
 
@@ -304,8 +304,39 @@ I found this routing to be very clean and it avoids all belts and rotating assem
 
 Let me preface by saying, the Oil Catch Can routing of this job is my least favorite work I did. Not because its difficult, its pretty easy, but I did not come up with an elegant solution. Most of the solutions I found online were not elegant either. You could elect to vent crankcase pressure to atmosphere instead of installing a catch can, but you would have to vent from two locations (Valve cover vent & oil filter adapter vent) or plug one and vent the other. Both of those solutions seem to risk getting oil vapors all over your engine. 
 
-I elected to purchase an [Evil Energy 300 ml Baffled Catch Can](https://www.ievilenergy.com/products/baffled-oil-catch-can-300ml) for two reasons. One, it was a cheap two port solution for something I was not inspired to do anyway, and two, it had a dipstick so I can check my oil levels. Its been fine, no better, no worse. 
+I elected to purchase an [Evil Energy 300 ml Baffled Catch Can](https://www.ievilenergy.com/products/baffled-oil-catch-can-300ml) for two reasons. One, it was a cheap two port solution for something I was not inspired to do anyway, and two, it had a dipstick so I can check my oil levels. Its been fine, no better, no worse.
 
 The 924S and 944 has this bracket held in with 2 19mm bolts on either side, forward of the sway bar. You can see the driver side circled in red below.
 
 ![Bracket for Catch Can & IACV](/images/section_1_oil_4.png)
+
+I ended up mounting the catch can to this bracket on the passenger side, as you can see below in the bottom left side of the image, just ahead of the headlight bracket.
+
+![Catch Can Mounting](/images/section_1_oil_5.png)
+
+Because the catch can routing has the inlets from both the crankcase vent on the top of the engine, and the oil filter adapter from BBG on the side of the engine, you need a two-in-to-one adapter to get both lines in. More on that in the Adapters and Lines section below. 
+
+The catch can outlet routes back to the intake manifold for my build. 
+
+---
+
+### Lines and Adapters
+
+Similar to the Fuel lines, I used a set of Braided Nylon Stainless AN lines, AN10 for the oil lines, and purchased a bulk kit with some adapters and line. Those are listed below, along with other adapters I needed. I think I used the whole 25 feet due to my long routing scheme. 
+
+ * [Evil Energy 10AN Kit - 25Ft](https://www.amazon.com/EVIL-ENERGY-Fitting-Braided-Universal/dp/B0FND1HGM5)
+ * [10AN to Hose Barb ](https://www.amazon.com/EVIL-ENERGY-Female-Fitting-Straight/dp/B0DRBNHV59) for Catch Can outlet back to intake manifold 
+ * [3 Way 10AN Splitter](https://www.amazon.com/gp/aw/d/B0CQX1DK6V?th=1) for two vent lines to Catch Can inlet
+ * [Radium 10AN Low Profile Fitting](https://www.enjukuracing.com/products/radium-10an-orb-swivel-banjo-to-10an-male-fitting.html) is more or less required for the breather vent on top of the engine
+ * Two (2) [M16 to 10AN ORB fittings](https://www.amazon.com/EVIL-ENERGY-Fitting-Adapter-Aluminium/dp/B0B7BM1862?th=1) for the catch can 
+ * Silicone line from Catch can outlet to the intake manifold, I just used some of the line I bought for the steam vent kit as discussed in Section 1.4
+
+In order to route oil through the oil cooler and back to the engine, you will need a sandwich plate. If you are using the Mishimoto plate I listed below, you will need some adapters as well. 
+
+ * [Mishimoto Oil Sandwich Plate](https://www.mishimoto.com/oil-sandwich-plate-m20-silver.html)
+ * Two (2) [M20 to 10AN Banjo Fittings](https://www.mishimoto.com/banjo-fitting-bolt-m20-x-10an-black.html) to clear the intake manifold with your lines
+ * [3/4 Sandwich Plate Adapter](https://www.mishimoto.com/stainless-steel-sandwich-plate-adapter-3-4-16unf.html) to mount the sandwich plate to the Oil Filter Housing provided by BBG
+
+I will touch on routing the oil breather lines a bit more in Section 7, but this should give you a good sense of what you need to build the oiling system. 
+
+## Section 1.7 - Other Hardware
