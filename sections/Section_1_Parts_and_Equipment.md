@@ -72,6 +72,7 @@ The following are optional / only required if you are tearing down the engine
     * Note, I like HAAS. They are good quality for not crazy money
  * A [3-4" Micrometer](https://www.haastooling.com/p/09-0221)
  * A [1-6" Bore Micrometer](https://www.haastooling.com/p/09-0393)
+ * A coolant system pressure tester is pretty nice to have. The [Mishimoto kit](https://www.amazon.com/dp/B08X7FXR9V?plpRedirect=mhFallback&ref=clp_hp_h_pc) works great
 
 ### VW Audi Specific Tools
 
@@ -133,9 +134,24 @@ I found all of these at either Amazon or the local Auto parts store.
    * [5/8 Heater Hose](https://www.amazon.com/gp/aw/d/B0BRJFG4B8?pd_rd_plhdr=t&hsa_cr_id=0&qid=1798498512&sr=1-1-fec03104-6f11-4242-8f79-15fae2896f66&i=aps&aref=9nXcl6lOvN&_encoding=UTF8&ref_=sbx_s_sparkle_sbtcd_asin_0_title&pd_rd_w=Lz1f3&content-id=amzn1.sym.22e060df-ce87-467b-805a-61b8bd37fbe9%3Aamzn1.sym.22e060df-ce87-467b-805a-61b8bd37fbe9&pf_rd_p=22e060df-ce87-467b-805a-61b8bd37fbe9&pf_rd_r=3SN91QABABRTMJ30G6ZB&pd_rd_wg=Ap0Gl&pd_rd_r=aa4ded69-7e3f-4c7e-8aa1-59df1a720101&th=1)
    * [90 Degree 3/4](https://www.amazon.com/90-Degree-Connector-Heavy-Duty-Joint-Automotive/dp/B0H5JLWV7B/ref=sr_1_7_sspa?crid=3DVZLO4JNTXU1&dib=eyJ2IjoiMSJ9.wB732R4KIe7wYeMBjgi7P5xp_np7FtgzJ_o4LsB7BSC_RIuohAHAbuV2JCUvwkYZJvcbZQ-3EewXVUD3ks6pTTyTuecOnst8eAAxrkCClx6BNjGsXBu1r_xhqV8EQK84uN3cL46vWn48_fhg8qZ9wFQRu0IPXEhVW8Kr1Mxz_G5DM087XHxPbSo_Vye7KoWkym5R2Mj-wv6CDaW_2ovDYrmrC0qAzCIjcx3BOf3o8WZZj8iEAABuiu6pwc4h4hkffJwn3oTHJerVq6QefyWudY2UXrqxM-rz5t4kqJnvnW8.PGHqsauu9gaTFXpGvj8CcOwApb377LwUw3UE_PcayZ4&dib_tag=se&keywords=90%2Bdegree%2B3%2F4s%2Belbow&qid=1798498573&s=hi&sprefix=90%2Bdegree%2B3%2F4s%2Belbow%2Ctools%2C141&sr=1-7-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1)
    * [90 Degree 5/8](https://www.amazon.com/Coolant-Adapter-Connector-Cooling-Systems/dp/B0HK3B5SZQ/ref=sr_1_15?crid=MQBH9JHD4LDE&dib=eyJ2IjoiMSJ9.zqFNzrPQUSTB29TviLSPyfLcM33EfaIdTk7f95FDreZI0Ck9t82SrGzu448ag08PmgVP5akZvpo2WR6UxoFSzNTD_irw9__ab2T23W2QGTN9KbqDaVA8ocuA8nA81xCKAIg_eEJN_fqe0AaXTu6P3Mfc3V4jcET-4YJeoD5R7J44Ko1eqHNT9oCavBctVggI8980mzVlT4R0AtXFtMJDC_KvUgv4vcsyPHWwWAB3tAyTobxDdEY3z46XEgZJ48R6VcO-7Yb45g73NvJUk4axDyWPi_GwcxAToxG9Y0HCeV8.Ds2qy2YuSmNv4yQ79S8r5xlz5KIHMS1rxFIbBKNRlw8&dib_tag=se&keywords=90+degree+5%2F8+elbow&qid=1798498626&s=hi&sprefix=90+degree+5%2F8+elbow%2Ctools%2C245&sr=1-15)
-* [1999 Escalade Heater Control Valve](https://www.oreillyauto.com/detail/c/murray-climate-control/air-conditioning---heating/heater-control-valve/bec7acaa888e/murray-climate-control-heater-control-valve/mry0/74781/v/a/2851/automotive-suv-1999-cadillac-escalade)
+ * [1999 Escalade Heater Control Valve](https://www.oreillyauto.com/detail/c/murray-climate-control/air-conditioning---heating/heater-control-valve/bec7acaa888e/murray-climate-control-heater-control-valve/mry0/74781/v/a/2851/automotive-suv-1999-cadillac-escalade)
 
+My rear thermostat housing had a port that was unused (red circle below), so I purchased a silicone block off plug with some RTV and it seems to be holding fine.
+ * [Silicone Block Off Plug Set](https://www.harborfreight.com/silicone-rubber-plug-and-cap-set-116-piece-70792.html)
+ 
+![Block Off Hole Location](/images/section_1_cooling_2.png)
 
+As BBG mentions, you'll need a 1.8T Thermostat Neck. They come in plastic, super cheap aluminum, and aluminum. Buy it in either plastic or real aluminum. 
 
+ * [ECS Tuning Cast Aluminum Housing](https://www.ecstuning.com/b-ecs-parts/heavy-duty-cast-aluminum-thermostat-housing/006660ecs01~a/)
+ * [1.8T Plastic Housing](https://www.fcpeuro.com/products/audi-vw-thermostat-housing-febi-180459)
 
+And of course you'll need a thermostat. 
+ * [Thermostat](https://www.fcpeuro.com/products/audi-vw-engine-coolant-thermostat-044121113)
+
+Do yourself a favor and buy 3 gallons of distilled water to start, and then 1 container of coolant concentrate (pink). Fill the car with distilled water until you pressurize it and confirm that you aren't leaking water everywhere, then cycle in some concentrate to get a good mix. 
+
+Finally, some silicone hose in 5/16, 10 feet should do. 
+
+ * I recommend the [Evil Energy 10 Foot](https://www.amazon.com/EVIL-ENERGY-Vacuum-Silicone-Pressure/dp/B0FQJ1YSZH/ref=sr_1_1_sspa?th=1) kit with 5/32, 1/4, 5/16, and 1/2 hose, because it will come in handy in for vacuum lines as well later. 
 
