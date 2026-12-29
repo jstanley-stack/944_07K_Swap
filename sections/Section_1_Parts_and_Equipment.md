@@ -24,7 +24,7 @@ I purchased the [1 Ton Harbor Freight](https://www.harborfreight.com/1-ton-capac
 
 In order to install the 07K engine with the 1 Ton Hoist, I had to remove the front bumper (2, 19mm bolts) and even then, the boom length was not long enough to guide the engine on to the mounts with the torque tube installed. I was basically having to swing the engine to get it close to the engine mount holes. 
 
-I ended up having to remove the transmission and sliding the torque back to get enough space to swing the 07K engine in to its mounts. It was absolutely a 2 person job and even then, it sucked. So do yourself a favor and buy the 2 ton hoist. 
+I ended up having to remove the transmission and sliding the torque tube back to get enough space to swing the 07K engine in to its mounts. It was absolutely a 2 person job and even then, it sucked. So do yourself a favor and buy the 2 ton hoist. If you already have a 1 ton hoist, I recommend pulling the transmission out and sliding the torque tube back. You'll also need to lower the subframe a bit.
 
 ### Engine Stand - 3 Options
 
@@ -268,5 +268,44 @@ I also opted to run a mechanical fuel pressure gauge, partially because I didn't
 
 As mentioned before, I don't run power steering on this car. Therefore, I mounted my Regulator/Damper to the old power steering resevoir location using a 3D printed bracket and a friction fit. You can find that file in Appendix A.2. 
 
+## Section 1.6 - Oil System Parts
 
+This section is going to be focused on the parts necessary for the oiling system. 
 
+In general, this section will focus on the Oil Cooler, Oil Catch Can, and Lines & Adapters. 
+
+### Oil Cooler
+
+The 07K and 944 both use integrated oil coolers. The 07K uses one that was integrated as part of the oil filter, while the 944 uses one that was water cooled and mounted below the exhaust manifold. 
+
+Neither of these are reusable for the swap, so you are left with two choices, delete the oil cooler all together, or use an external oil cooler. 
+
+If you are opting for big power, an oil cooler is a necessity. Even if you aren't, odds are that an oil cooler will only help you and they aren't that expensive or difficult to install, so I opted to keep one. 
+
+I purchased a [Mishimoto 10 Row Oil Cooler](https://www.mishimoto.com/universal-oil-cooler-10-row-silver.html) with 10AN inlet and outlet. This size seemed sufficient for my NA needs. 
+
+The 924S has a metal lower lip that I designed a 30 degree bracket to mount on to the ears of the cooler (seen below). 
+
+![Oil Cooler Mounting Ears](/images/section_1_oil_1.png)
+
+And here it is installed in the vehicle:
+
+![Oil Cooler Installed](/images/section_1_oil_2.jpeg)
+
+The lines route through the front bumper and connect the oil filter sandwich plate (see Lines & Adapters section below) to the cooler. An image from the top of the routing can be seen below. 
+
+![Oil Cooler Routing on top of engine](/images/section_1_oil_3.png)
+
+I found this routing to be very clean and it avoids all belts and rotating assemblies. It has a very small amount of clearance to the alternator casing, but I wasn't too worried about that. 
+
+---
+
+### Oil Catch Can
+
+Let me preface by saying, the Oil Catch Can routing of this job is my least favorite work I did. Not because its difficult, its pretty easy, but I did not come up with an elegant solution. Most of the solutions I found online were not elegant either. You could elect to vent crankcase pressure to atmosphere instead of installing a catch can, but you would have to vent from two locations (Valve cover vent & oil filter adapter vent) or plug one and vent the other. Both of those solutions seem to risk getting oil vapors all over your engine. 
+
+I elected to purchase an [Evil Energy 300 ml Baffled Catch Can](https://www.ievilenergy.com/products/baffled-oil-catch-can-300ml) for two reasons. One, it was a cheap two port solution for something I was not inspired to do anyway, and two, it had a dipstick so I can check my oil levels. Its been fine, no better, no worse. 
+
+The 924S and 944 has this bracket held in with 2 19mm bolts on either side, forward of the sway bar. You can see the driver side circled in red below.
+
+![Bracket for Catch Can & IACV](/images/section_1_oil_4.png)
