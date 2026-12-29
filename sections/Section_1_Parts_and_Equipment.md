@@ -34,9 +34,11 @@ If you don't already own an engine stand, you can get away with one of the follo
  * Option 2 - 1/2 Ton Pittsburgh Stand with [S&P Automotive Adapter mount ](https://s-pautomotive.com/product/07k-engine-stand-mount/)
  * Option 3 - 1 Ton Pittsburgh Stand with [Eurowise Adapter Mount](https://shop.eurowise.com/products/ew07kesa?srsltid=AY6E962TTOUcYWJtFZG7o_8U74CiJmcp0xf9X4unfB78FH1Z6liTJObp) 
 
-It is my understanding that the Eurowise adapter will not fit on the new 1/2 ton Pittsburgh stands due to the eurowise adapter having a larger diameter. They may work on older versions of the Pittsburgh stand, just check if your plate carrier diameter is 2.375" or 2". 
+It is my understanding that the Eurowise adapter will not fit on the new 1/2 ton Pittsburgh stands due to the Eurowise adapter having a larger diameter. They may work on older versions of the Pittsburgh stand, just check if your plate carrier diameter is 2.375" or 2". If the latter, you can't use the Eurowise unit
 
-If you chose to modify the plate, you'll need a 1/2 Cobalt Drill Bit. You can use 3 of the 4 existing arms on the stand to get two M6 bolts and 1 M8 bolt in the red circles below, and then use your cobalt drill to put a bolt hole in the center blue circle. 
+If you chose to modify the plate, you'll need a 1/2 Cobalt Drill Bit. You can use 3 of the 4 existing arms on the stand to get two M6 bolts and 1 M8 bolt in the red circles below, and then use your cobalt drill to put a bolt hole in the center blue circle. The carrier plate is solid steel, so you'll be drilling for a while. Get a good quality bit and use cutting fluid. Take time to clear out the chips periodically. 
+
+I did this with a battery powered drill and it worked fine, but I did deplete one battery along the way. 
 
 ![Bolt Holes for Adapter](/images/section_1_engine_1.jpeg)
 
@@ -44,7 +46,7 @@ The end result looks a little like this:
 
 ![With Carrier Attached](/images/section_1_engine_2.jpeg)
 
-You'll find you have a lot of options with how to arrange the arms, assuming you drill that center hole. This worked very well for me. Because I was on a time crunch to get the lower oil pan mailed off the BBG, I didn't want to wait for a stand to come in. The result was a $30 drill bit and some cutting fluid. 2 M6 and 2 M8 bolts would be enough to hold up the whole car, so just get some Grade 10.8 or 12.9 and you'll be fine. 
+You'll find you have a lot of options with how to arrange the arms, assuming you drill that center hole. This worked very well for me. Because I was on a time crunch to get the lower oil pan mailed off the BBG, I didn't want to wait for a stand to come in. The result was a $30 drill bit and some cutting fluid. 2 M6 and 2 M8 bolts would be enough to hold up the whole car, so just get some Grade 10.8 or 12.9 hardware and you'll be fine. 
 
 ## Section 1.2 - Tools
 
@@ -74,6 +76,8 @@ The following are optional / only required if you are tearing down the engine
  * A [1-6" Bore Micrometer](https://www.haastooling.com/p/09-0393)
  * A coolant system pressure tester is pretty nice to have. The [Mishimoto kit](https://www.amazon.com/dp/B08X7FXR9V?plpRedirect=mhFallback&ref=clp_hp_h_pc) works great
 
+---
+
 ### VW Audi Specific Tools
 
 There are two VW Audi Tools that you should definitely have, and 1 additional if you are planning on taking off the cylinder head. 
@@ -87,11 +91,14 @@ There are two VW Audi Tools that you should definitely have, and 1 additional if
 - Optional - Polydrive Tool for removing Head Bolts - T10070
     - [FCP Euro - $35](https://www.fcpeuro.com/products/vw-audi-head-bolt-socket-assenmacher-3462)
 
+---
+
 ### Super Speciality Tools
 
-You don't *need* a 3D Printer for this job to go well. However, I will say, I printed my Intake Tube with ICV Port and my Fuel Pressure Regulator bracket, as well as a few other bits along the way. If you weren't planning on buying one, don't bother, but if you were considering it, this might be your sign. 
+You don't *need* a 3D Printer for this job to go well. However, I will say, I printed my Intake Tube with ICV Port, Oil Cooler Mounts, and my Fuel Pressure Regulator bracket, as well as a few other bits along the way. If you weren't planning on buying one, don't bother, but if you were considering it, this might be your sign. 
 
 I got by with a cheap AnyCubic unit. 
+
 
 ## Section 1.3 - Engine Parts 
 
@@ -103,6 +110,8 @@ The green Radium Fuel Pressure Regulator/Damper can be seen on mounted to the Po
 
 ![Engine Stuff](/images/section_1_engine_3.jpeg)
 
+---
+
 ### Back to Engine Parts
 
  * [SPA Cast Turbo Exhaust Manifold](https://spaturbousa.com/products/spa-turbo-t3-manifold-for-vw-5-cyl-2-5l-20v-fsi-engines-tmw17) was my choice for manifold, with a wastegate block off since I am staying NA for the time being. 
@@ -112,11 +121,11 @@ The green Radium Fuel Pressure Regulator/Damper can be seen on mounted to the Po
  
 I had previously removed Power Steering from the engine, so I needed an aftermarket solution as opposed to the BBG power steering bracket. 
 
- * I used the [iAbed AC Delete Pulley](https://byiabed.com/07K-25-Rabbit-TT-RS-AC-Delete-Pulley_p_94.html) along with a [06K145172 Idler Pulley Assembly](https://www.fcpeuro.com/products/vw-idler-pulley-febi-103897) with pulley removed and the red section cut off to clear the steering rack.  
+ * I used the [iAbed AC Delete Pulley](https://byiabed.com/07K-25-Rabbit-TT-RS-AC-Delete-Pulley_p_94.html) along with a [06K145172 Idler Pulley Assembly](https://www.fcpeuro.com/products/vw-idler-pulley-febi-103897) with pulley removed and the red section cut off to clear the steering rack. This seems to be holding just fine, even at high RPM.  
 
 ![Pulley Cut Placement](/images/section_1_engine_4.png)
 
-## Cooling System Parts
+## Section 1.4 - Cooling System Parts
 
 I am going to shout out Cam from [AlliedCam1 on Youtube](https://www.youtube.com/@alliedcam1) for this next image. It was the best diagram of the cooling system I could find.
 
@@ -136,6 +145,10 @@ I found all of these at either Amazon or the local Auto parts store.
    * [90 Degree 5/8](https://www.amazon.com/Coolant-Adapter-Connector-Cooling-Systems/dp/B0HK3B5SZQ/ref=sr_1_15?crid=MQBH9JHD4LDE&dib=eyJ2IjoiMSJ9.zqFNzrPQUSTB29TviLSPyfLcM33EfaIdTk7f95FDreZI0Ck9t82SrGzu448ag08PmgVP5akZvpo2WR6UxoFSzNTD_irw9__ab2T23W2QGTN9KbqDaVA8ocuA8nA81xCKAIg_eEJN_fqe0AaXTu6P3Mfc3V4jcET-4YJeoD5R7J44Ko1eqHNT9oCavBctVggI8980mzVlT4R0AtXFtMJDC_KvUgv4vcsyPHWwWAB3tAyTobxDdEY3z46XEgZJ48R6VcO-7Yb45g73NvJUk4axDyWPi_GwcxAToxG9Y0HCeV8.Ds2qy2YuSmNv4yQ79S8r5xlz5KIHMS1rxFIbBKNRlw8&dib_tag=se&keywords=90+degree+5%2F8+elbow&qid=1798498626&s=hi&sprefix=90+degree+5%2F8+elbow%2Ctools%2C245&sr=1-15)
  * [1999 Escalade Heater Control Valve](https://www.oreillyauto.com/detail/c/murray-climate-control/air-conditioning---heating/heater-control-valve/bec7acaa888e/murray-climate-control-heater-control-valve/mry0/74781/v/a/2851/automotive-suv-1999-cadillac-escalade)
 
+Finally, some silicone hose in 5/16, 10 feet should be more than enough. This is just a steam vent back to the overflow tank, so vacuum hose works fine. 
+
+ * I recommend the [Evil Energy 10 Foot](https://www.amazon.com/EVIL-ENERGY-Vacuum-Silicone-Pressure/dp/B0FQJ1YSZH/ref=sr_1_1_sspa?th=1) kit with 5/32, 1/4, 5/16, and 1/2 hose, because it will come in handy in for vacuum lines as well later. 
+
 My rear thermostat housing had a port that was unused (red circle below), so I purchased a silicone block off plug with some RTV and it seems to be holding fine.
  * [Silicone Block Off Plug Set](https://www.harborfreight.com/silicone-rubber-plug-and-cap-set-116-piece-70792.html)
  
@@ -149,9 +162,111 @@ As BBG mentions, you'll need a 1.8T Thermostat Neck. They come in plastic, super
 And of course you'll need a thermostat. 
  * [Thermostat](https://www.fcpeuro.com/products/audi-vw-engine-coolant-thermostat-044121113)
 
+
 Do yourself a favor and buy 3 gallons of distilled water to start, and then 1 container of coolant concentrate (pink). Fill the car with distilled water until you pressurize it and confirm that you aren't leaking water everywhere, then cycle in some concentrate to get a good mix. 
 
-Finally, some silicone hose in 5/16, 10 feet should do. 
+## Section 1.5 - Fuel System Parts
 
- * I recommend the [Evil Energy 10 Foot](https://www.amazon.com/EVIL-ENERGY-Vacuum-Silicone-Pressure/dp/B0FQJ1YSZH/ref=sr_1_1_sspa?th=1) kit with 5/32, 1/4, 5/16, and 1/2 hose, because it will come in handy in for vacuum lines as well later. 
+Now we are going to switch over to talking about Fuel Delivery. There will be a section on Fuel Rails, Injectors, Lines and Adapters, and the Fuel Pressure Regulator
+
+### Fuel Rail 
+The 07K fuel system is returnless, while the 944 Fuel system is a return system, so you won't be able to use the 07K Fuel Rail. If your donor engine came with one, feel free to drop it on Ebay or Marketplace to recoup a couple bucks. 
+
+There are two main players in the Fuel Rail game for the 07K.
+
+  * [Option 1 - Integrated Engineering](https://performancebyie.com/products/ie-fuel-rail-vw-25l-5cyl) at about $180
+  * [Option 2 - Nuke Performance](https://www.nukeperformance.com/product.html/volkswagen-07k-fuel-rail) at about $250 
+
+I opted for the Integrated Engineering Unit and have been fairly pleased with the result. I do find their injector clip ridges, which the injector clips fit in to in order to hold the injectors in to place, a little sloppy. Even so, the rail is slim and easy to work with. 
+
+I have not used the Nuke Performance unit and I'm only mentioning it here because some people on the forums have reported them as a good option. Looking at the unit, it does look like their rail has a more positive lock on the injectors. However, the fitment seems questionable with the new BBG intake manifold. SOme of the bolt locations seem like they would be inaccessible. If I find any further information about this rail used with this particular swap, I will report back. 
+
+Another point of concern with the Nuke Rail is they specifically state the rail is meant for EV14 injectors. The OEM injectors likely will not fit. More on that in the injectors section.
+
+I can confidently report that the IE rail works just fine. 
+
+---
+
+### Injectors
+
+Because of the nature of my build, I had no reason to spring for larger injectors right out of the gate. I elected to reuse OEM injectors to reduce the overall cost of the build. 
+
+During my troubleshooting through first start up and break in, I thought I had a leaky injector and ended up replacing all 5 to be safe. A classic parts cannon maneuver. 
+
+The best I can find, the [OEM injectors are 210 cc / min](https://ksm-motorsports.com/products/5-x-210cc-fuel-injectors-for-2007-2014-volkswagen-beetle-jetta-2-5l-07k906031c), high impedence units. 
+
+If you are looking to replace your OEM injectors, FiveO Motorsports has remanufactured units that were of a high quality and significantly cheaper (about half the price) compared to buying a set from FCP Euro. 
+
+ * [Five O Motorsports OEM Injectors](https://www.fiveomotorsport.com/volkswagen-jetta-beetle-golf-rabbit-2.5l/)
+   * *Note*: My only recommendation with these is to go ahead and buy an [injector seal kit](https://www.urotuning.com/products/fuel-injector-installation-kit-vw-audi-2-5l-mk5-mk6-golf-jetta-beetle-b7-passat-sportwagen-022133047-kt) because I found the rubber to be pretty hard on the FiveO units
+
+If you are chasing big power, the OEM units are going to get maxed out quick, and you'll want to upgrade to a larger injector. 
+
+Assuming you opted for the Nuke Performance Rail, they offer a wide variety of [Bosch injectors](https://www.nukeperformance.com/category.html/injectors-ev14k) that will fit their rail. You can acheive some insane fuel outputs, which likely will need a high flow pump. I won't get in to that here, but Nuke appears to have plenty of options if you want to go that route. 
+
+If you are using the IE rail, you've got a few options. Disclaimer that I have tried none of these options, so do your own research here.
+
+As an aside, it seems like the 07K had two sets of injector part numbers.
+
+   - 07K906031B for 2005-2006
+   - 07K906031C for 2007-2014
+
+Looking at the BBG intake manifold, I would guess it was designed to the **C** part number, rather than the **B** part number. More on that in a bit.
+
+  * ECS Tuning will sell you a set of [550 cc injectors](https://www.ecstuning.com/b-bosch-parts/550cc-fuel-injector-set-of-five/injb550mkvkt/) which require an EV1 to Denso adapter, but they claim they are designed for the 07K. The spray nozzle on those seems very short, similar to the B part number above. I would be concerned about proper fuel atomization in to the cylinder, as it seems like a lot would end up on the walls of the intake manifold injector holes.
+  * **JAMES TO MEASURE INJECTOR AND ADD**
+
+---
+
+### Lines & Adapters
+
+If you are starting with a completely stock 944 Fuel System, you can go a couple of ways with running your fuel lines.
+
+Because I had already made the decision to use the IE Fuel Rail, which has AN style adapters, and my Fuel Pressure Regulator (see next section) also used AN fittings, I decided it would be best to adapt all my lines to AN after the Hard Lines. 
+
+If you are unaware, the 944 Hard lines at 8mm (output) and 10mm (return), which are very strange sizes and you'll need some adapters to make things work. Alternatively, you can run all new hardline. A bit more on that later.
+
+You can opt for stainless braided line or PTFE line. PTFE line works best if you are planning on going E85 now or in the future, but its a bit less flexible. If we had E85 accessible where I am, I probably would have gone that route, but we don't. I have run braided stainless line on my fuel pump inlet/outlet lines for 4 leak free years, so I figured that was good enough. 
+
+Note that you will have 3 sections of flexible line if you do a detached FPR, and 2 lines if you do a FPR to the rail.
+
+ - Output Hardline to Rail Inlet
+ - Rail Outlet to Fuel Pressure Regulator (depending on FPR design)
+ - FPR to Return Line
+
+My list of Lines and Adapters below. This whole process was one of the more annoying of the build. I hate stacking adapters, but no one that I've found makes a 10mm hardline to AN8 compression fitting. Lindsey racing has a 10mm to AN6, but then I would have needed to adapt AN6 up to AN8 for all my Rail/FPR fittings. If you know of a better way to do this, please let me know, but it holds pressure just fine so I'm making due. 
+
+  * [Evil Energy AN8 20Ft Kit](https://www.amazon.com/EVIL-ENERGY-Fitting-Braided-Universal/dp/B0FND1FS6N?th=1) should be an appropriate amount of line.
+  * [10 mm to M14 x 1.5 Adapter](https://belmetric.com/male-to-compression-set-metric-thread-adapter-zinc-plated-steel/?sku=FER10SEAL14X1.5)
+  * [M14 x 1.5 (Female) to AN8 (Male) Adapter](https://www.racetronix.biz/p/adapter-8-an-jic-male-to-m14x15-female-60-cone-seat/adf-8j1415mf)
+  * [8 mm to M12 x 1.5 Adapter](https://belmetric.com/male-to-compression-set-metric-thread-adapter-zinc-plated-steel/?sku=FER8SEAL12X1.5)
+  * [M12 x 1.5 (Female) to AN8 (Male) Adapter](https://www.racetronix.biz/p/adapter-8-an-jic-male-to-m12x15-female-60-cone-seat/adf-8j1215mf)
+
+The IE rail uses AN 8 ORB fittings on both sides, as did my fuel pressure regulator, so I bought 4 from Radium.
+  
+  * [AN8 ORB - AN8 Male Fitting ](https://www.radiumauto.com/products/8an-orb-fittings)
+
+Finally, some of the angles were really tight, so I bought 2 stubby right angle AN8 fittings that have been awesome. They fit directly to the hose on one side, so they are able to swivel which is worth its weight in gold.
+
+  * [AN8 Right Angle Hose Fitting](https://www.amazon.com/EVIL-ENERGY-Fitting-Profile-Aluminum/dp/B0CJX95KQN?th=1)
+
+---
+
+### Fuel Pressure Regulator & Damper
+
+I opted to run a Regulator and a Damper because thats what the original 944 system had. I figured it would help with pressure surges and Radium offered a combined unit that I liked. 
+
+BBG lists a Aeromotive unit from Summit that is just a Regulator, and I'm sure that is certainly adequate for the work as well. I have listed below a few options, but really any universal regulator should be fine. Just make sure you get a regulator that can handle up to 80 PSI. The recommended pressure for the 07K is 70 PSI, and you'll want some head room on that. 
+
+ * [Radium Fuel Pressure Regulator / Damper](https://www.radiumauto.com/products/fprd-ra-fuel-pressure-regulator-damper)
+ * [Aeromotive EFI Regulator ](https://www.summitracing.com/part/aeromotive/13139/3781147)
+ * [Evil Energy EFI Regulator 30-80 PSI](https://www.ievilenergy.com/products/fuel-pressure-regulator-adjustable-bypass-efi)
+
+I also opted to run a mechanical fuel pressure gauge, partially because I didn't need the digital information once setting fuel pressure, and partially because I thought a gauge under the hood would look very cool. 
+
+ * [Radium Fuel Pressure Gauge 0 - 100 psi](https://www.radiumauto.com/products/fuel-pressure-gauge-0-100psi?_pos=1&_sid=c697b4929&_ss=r)
+
+As mentioned before, I don't run power steering on this car. Therefore, I mounted my Regulator/Damper to the old power steering resevoir location using a 3D printed bracket and a friction fit. You can find that file in Appendix A.2. 
+
+
 
