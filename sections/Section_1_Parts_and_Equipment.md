@@ -165,6 +165,18 @@ And of course you'll need a thermostat.
 
 Do yourself a favor and buy 3 gallons of distilled water to start, and then 1 container of coolant concentrate (pink). Fill the car with distilled water until you pressurize it and confirm that you aren't leaking water everywhere, then cycle in some concentrate to get a good mix. 
 
+---
+
+### Optional - SPAL Fans
+
+The original 944 Fans are pretty tired and heavy by this point, and moreso, they are uncaged. The cooling hoses route very close, or in my case, attached to the fan shroud. So the last thing you want is a fan cutting through your cooling hoses. Especially when some of those hoses are $60-$100. Ask me how I know. 
+
+Fortunately, a pair of [SPAL 10" Low Profile Puller Fan](https://www.holley.com/products/cooling/fans/parts/30100435) fits perfectly in the existing fan shroud with no modification. I zip tied my fans to the shroud 3 years ago and have never looked back. Great cooling with lower stress on the cooling system for a reasonable price. If you are going to be triggering the fans off the ECU anyway, might as well pick these up. 
+
+You can see a side-by-side below.
+
+![Cooling Fans](/images/section_1_cooling_3.jpg)
+
 ## Section 1.5 - Fuel System Parts
 
 Now we are going to switch over to talking about Fuel Delivery. There will be a section on Fuel Rails, Injectors, Lines and Adapters, and the Fuel Pressure Regulator
